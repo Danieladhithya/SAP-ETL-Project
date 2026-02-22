@@ -1,0 +1,34 @@
+# ─────────────────────────────────────────────────────────────
+# SAP ETL Pipeline – Cron Job Configuration
+#
+# Method : System cron (alternative to Airflow for simple setups)
+# Usage  : crontab -e  →  paste the line below
+#
+# This runs the full ETL pipeline at 02:00 AM daily,
+# mirroring SAP Background Job (SM36) scheduling behavior.
+# ─────────────────────────────────────────────────────────────
+
+# Environment variables for cron context
+SHELL=/bin/bash
+PATH=/usr/local/sbin:/usr/local/bin:/sbin:/bin:/usr/sbin:/usr/bin
+SAP_ETL_PROJECT_DIR=/opt/sap-etl-pipeline
+DATABASE_URL=postgresql+psycopg2://etl_user:etl_pass@localhost:5432/sap_etl_db
+
+# ──────────────────────────────────────────────────────────────
+# DAILY ETL BATCH – 02:00 UTC (off-peak window)
+# ──────────────────────────────────────────────────────────────
+#  MIN  HOUR  DOM  MON  DOW   COMMAND
+0      2     *    *    *     cd /opt/sap-etl-pipeline && \
+    /usr/bin/python3 data/raw/generate_raw_data.py >> logs/cron_raw_gen.log 2>&1 && \
+    /usr/bin/python3 etl/etl_pipeline.py >> logs/cron_etl.log 2>&1
+
+# ──────────────────────────────────────────────────────────────
+# WEEKLY LOG CLEANUP – Sunday 03:00 UTC
+# ──────────────────────────────────────────────────────────────
+0      3     *    *    0     find /opt/sap-etl-pipeline/logs -name "*.log" -mtime +30 -delete
+
+# ──────────────────────────────────────────────────────────────
+# DAILY JOB HEALTH CHECK – 06:00 UTC (post-batch review window)
+# ──────────────────────────────────────────────────────────────
+0      6     *    *    *     cd /opt/sap-etl-pipeline && \
+    /usr/bin/python3 monitoring/job_monitor.py >> logs/daily_monitor.log 2>&1

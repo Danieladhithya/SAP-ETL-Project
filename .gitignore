@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.env
+
+# Logs
+logs/
+*.log
+
+# Data outputs (keep raw only)
+data/processed/
+data/failed/
+data/raw/raw/
+
+# Airflow
+airflow.cfg
+airflow.db
+standalone_admin_password.txt
+webserver_config.py
+
+# Docker
+.docker/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,201 @@
+customer_id,first_name,last_name,email,company_name,country_code,phone,credit_limit,currency,registration_date,is_active,customer_segment,account_manager
+CUST-1001,Maria,Schmidt,maria.schmidt32@company.com,,IN,+1-816-1445199,359429.71,INR,2023-07-24,Y,SMB,Anna Silva
+CUST-1002,Anna,  Johnson  ,anna.johnson49@gmail.com,Johnson LLC,  CA  ,+1-843-7067228,,GBP,2023-04-22,0,STARTUP,Anna Patel
+CUST-1003,Maria,Kim,maria.kim69@company.com,Kim GmbH,US,+1-232-6292423,37763.36,JPY,2023-10-07,0,GOVERNMENT,Chen Patel
+CUST-1004,Omar,Silva,omar.silva75@corp.org,Silva AG,FR,+1-896-8082668,195459.82,INR,2022-01-24,Y,STARTUP,Anna Johnson
+CUST-1005,Chen,Dubois,chen.dubois93@enterprise.net,Dubois Inc.,SG,+1-582-3710343,390420.11,USD,  2024-09-27  ,1,SMB,Maria Johnson
+CUST-1006,Maria,Hassan,maria.hassan17@corp.org,Hassan GmbH,IN,+1-608-7264956,261200.04,,2023-04-17,Y,ENTERPRISE,
+CUST-1007,Lucas,Dubois,lucas.dubois70@company.com,Dubois Ltd.,  DE  ,+1-562-8106470,432599.19,  AUD  ,2023-11-26,Y,SMB,Chen Smith
+CUST-1008,Sophie,,sophie.patel57@biz.io,Patel LLC,FR,+1-692-4586084,451709.22,USD,2023-06-28,0,GOVERNMENT,Lucas Patel
+CUST-1009,Emily,Hassan,emily.hassan96@enterprise.net,Hassan Inc.,DE,+1-270-2140194,121425.93,EUR,2022-03-23,0,STARTUP,Priya Müller
+CUST-1010,David,Wang,david.wang59@enterprise.net,,BR,+1-557-2154126,187915.91,JPY,2024/12/19,1,ENTERPRISE,
+CUST-1011,Omar,Wang,omar.wang37@biz.io,Wang Corp.,  US  ,,320371.12,AUD,2024-05-25,Y,SMB,Anna Kim
+CUST-1012,David,Wang,david.wang40@enterprise.net,Wang Inc.,DE,+1-773-7817881,375991.42,EUR,2022-12-29,Y,STARTUP,David Patel
+CUST-1013,Maria,Smith,maria.smith61@company.com,Smith Inc.,IN,+1-485-2164686,143166.87,INR,2023-11-10,Y,STARTUP,  Lucas Schmidt  
+CUST-1014,Anna,  Müller  ,anna.müller78ATbiz.io,Müller AG,IN,+1-271-6539837,333376.8,GBP,2024-04-16,false,SMB,David Wang
+CUST-1015,Lucas,Smith,lucas.smith39@enterprise.net,Smith Inc.,BR,+1-953-3846949,145474.27,JPY,2023-04-27,N,,Sophie Kim
+CUST-1016,Maria,Dubois,maria.dubois81@biz.io,,CA,+1-912-9689889,280915.87,USD,2024-08-09,true,GOVERNMENT,Omar Smith
+CUST-1017,Omar,Dubois,omar.dubois96@corp.org,Dubois GmbH,IN,+1-279-5793722,171244.53,USD,2023-04-19,N,ENTERPRISE,Anna Hassan
+CUST/1018,James,  Patel  ,james.patel50@biz.io,Patel AG,CA,+1-952-4700025,140102.98,INR,2024-04-08,0,ENTERPRISE,Emily Kim
+CUST-1019,Maria,Smith,maria.smith60@company.com,Smith GmbH,CA,+1/283/8890439,30782.38,EUR,2022-03-24,N,ENTERPRISE,Priya Wang
+CUST-1020,Maria,Kim,,Kim Ltd.,DE,+1-519-7296605,358932.28,AUD,2023-09-10,true,ENTERPRISE,David Müller
+CUST-1021,Anna,Schmidt,anna.schmidt63@gmail.com,Schmidt AG,BR,+1-476-9111742,413738.63,GBP,2022-06-27,0,GOVERNMENT,  David Müller  
+CUST-1022,Chen,Dubois,,Dubois Ltd.,CA,+1-976-5031966,324721.94,,2024-04-08,1,STARTUP,Omar Müller
+CUST-1023,Omar,Müller,omar.müller90ATcorp.org,Müller Pvt Ltd,FR,+1-956-9123504,296845.52,JPY,2022-07-25,1,SMB,Omar Wang
+CUST-1024,,Hassan,james.hassan90@company.com,Hassan Corp.,FR,,203350.18,,,Y,GOVERNMENT,Emily Patel
+CUST-1025,David,Dubois,david.dubois39@biz.io,Dubois SA,IN,+1-470-2362099,,INR,2024-08-20,N,STARTUP,Sophie Johnson
+CUST-1026,Lucas,Kim,,Kim Ltd.,SG,+1-782-5842082,237005.5,INR,2024-10-21,,GOVERNMENT,
+CUST-1027,Emily,Kim,emily.kim98@enterprise.net,Kim Inc.,SG,+1-703-2530793,207132.31,USD,2023-11-07,0,GOVERNMENT,Omar Schmidt
+CUST-1028,Anna,Silva,anna.silva15ATcorp.org,Silva Pvt Ltd,JP,+1-978-1865901,276863.72,INR,2024-09-19,false,SMB,  Lucas Hassan  
+CUST-1029,Maria,Patel,maria.patel60@gmail.com,Patel LLC,JP,+1-449-8663605,194875.08,JPY,2022-10-07,1,GOVERNMENT,Omar Silva
+CUST-1030,Lucas,Silva,lucas.silva20@corp.org,Silva SA,IN,+1-444-7425184,388894.52,INR,2024-02-20,false,SMB,James Wang
+CUST-1031,Emily,Müller,emily.müller57@gmail.com,Müller LLC,JP,+1-471-6680114,  201754.25  ,AUD,2024-02-18,false,GOVERNMENT,James Kim
+CUST-1032,,Patel,lucas.patel56@gmail.com,,GB,+1-641-3442255,208965.62,EUR,2022-06-11,0,SMB,Emily Wang
+CUST-1033,Lucas,Dubois,  lucas.dubois86@gmail.com  ,Dubois Corp.,GB,+1-634-5195951,154550.23,  INR  ,2024-01-06,false,GOVERNMENT,Emily Schmidt
+CUST-1034,Sophie,Silva,sophie.silva78@enterprise.net,Silva Ltd.,FR,+1-842-1661401,223207.48,AUD,2023-08-28,0,SMB,Anna Hassan
+CUST-1035,,Wang,lucas.wang62@enterprise.net,Wang Corp.,CA,  +1-770-7136687  ,11889.73,INR,2023-06-21,false,ENTERPRISE,Sophie Schmidt
+CUST-1036,Omar,Müller,,Müller Ltd.,GB,+1-318-2630611,271085.57,GBP,2024-05-08,false,GOVERNMENT,Sophie Kim
+CUST-1037,Lucas,Schmidt,lucas.schmidt28@corp.org,Schmidt Pvt Ltd,  AU  ,+1-394-3049499,,AUD,  2022-02-13  ,N,SMB,Priya Kim
+CUST-1038,Priya,Müller,priya.müller77@gmail.com,,,  +1-802-6431983  ,30937.51,,2024-09-02,1,ENTERPRISE,Priya Kim
+CUST-1039,Omar,Silva,omar.silva83@gmail.com,Silva SA,DE,  +1-529-3488628  ,314037.16,AUD,2024-12-22,true,ENTERPRISE,Maria Hassan
+CUST-1040,Priya,  Smith  ,priya.smith30@corp.org,Smith SA,FR,,51148.9,GBP,2022-05-03,true,ENTERPRISE,David Schmidt
+CUST-1041,Emily,Silva,emily.silva14@biz.io,Silva Pvt Ltd,DE,+1-787-4794319,423351.8,JPY,2022-02-23,false,  STARTUP  ,Lucas Müller
+CUST-1042,Chen,Wang,chen.wang9@company.com,Wang AG,AU,+1-532-2425342,82012.05,USD,2023-07-12,0,GOVERNMENT,  Priya Hassan  
+CUST-1043,,Silva,sophie.patel57@biz.io,Silva SA,GB,+1-322-1129686,218174.23,JPY,2024-10-21,false,ENTERPRISE,
+CUST-1044,,Kim,anna.kim74@corp.org,Kim AG,JP,+1-570-2478574,57402.25,INR,2024-03-21,false,STARTUP,Maria Hassan
+CUST-1045,Omar,Hassan,omar.hassan45@enterprise.net,Hassan Ltd.,SG,+1-977-2264218,387559.8,JPY,2024-07-08,true,STARTUP,Anna Wang
+CUST-1046,Sophie,Dubois,  sophie.dubois36@biz.io  ,,SG,+1-593-8763013,477344.58,USD,2023-01-21,0,ENTERPRISE,Anna Johnson
+CUST-1047,Chen,Schmidt,chen.schmidt91@corp.org,Schmidt Ltd.,AU,,281191.79,GBP,2022-11-04,true,STARTUP,David Wang
+CUST-1048,Maria,Silva,maria.silva83@enterprise.net,Silva AG,CA,+1-218-7083379,475828.81,INR,2022-10-09,1,ENTERPRISE,  Omar Hassan  
+CUST-1049,Emily,Wang,emily.wang20@company.com,  Wang AG  ,IN,+1-825-5780297,392981.18,EUR,2024-08-18,N,GOVERNMENT,Lucas Smith
+CUST-1050,David,Wang,david.wang78@company.com,Wang Ltd.,BR,+1-491-2407191,140031.69,EUR,2022-07-07,N,STARTUP,David Schmidt
+CUST-1051,Anna,Patel,anna.patel11@enterprise.net,Patel AG,GB,+1-683-3328554,237209.51,,2022-11-03,false,  GOVERNMENT  ,Priya Silva
+CUST-1052,Priya,Smith,priya.smith9@gmail.com,Smith SA,GB,+1-829-6919270,211200.96,USD,2024/01/09,true,ENTERPRISE,Sophie Schmidt
+CUST-1053,Anna,Silva,anna.silva46@gmail.com,Silva Inc.,US,+1-546-3937508,343917.87,INR,  2022-10-04  ,Y,ENTERPRISE,James Müller
+CUST-1054,Omar,Smith,omar.smith33@gmail.com,Smith SA,DE,+1-647-7711251,447845.56,EUR,2024-10-15,true,ENTERPRISE,Maria Smith
+CUST-1055,Chen,Hassan,chen.hassan42@gmail.com,Hassan Corp.,AU,+1-944-6914963,220295.55,USD,2024-04-11,false,ENTERPRISE,
+CUST-1056,Priya,Müller,priya.smith30@corp.org,Müller Pvt Ltd,BR,+1-521-5675638,61157.06,INR,2022-08-30,1,SMB,Lucas Dubois
+CUST-1057,Chen,Johnson,chen.johnson23@corp.org,Johnson SA,BR,+1-507-3642499,464025.61,GBP,2022-09-06,N,GOVERNMENT,Emily Müller
+CUST-1058,Omar,Wang,omar.wang9@enterprise.net,Wang LLC,FR,+1-857-2244282,341653.95,JPY,2023-01-08,N,ENTERPRISE,Omar Wang
+CUST-1059,Chen,Müller,chen.müller45@biz.io,Müller Ltd.,GB,+1-295-9431778,297945.18,EUR,2023-11-23,,ENTERPRISE,Emily Silva
+CUST-1060,Emily,Smith,emily.smith64@biz.io,Smith Inc.,DE,+1-361-8375356,234898.87,EUR,2023-10-16,1,SMB,
+CUST-1061,Sophie,Johnson,sophie.johnson58@company.com,Johnson Corp.,FR,+1-791-6246485,83874.49,INR,2023-09-24,Y,GOVERNMENT,Priya Kim
+,James,Silva,james.silva77@corp.org,Silva SA,,+1-783-4265774,147857.84,INR,2023-07-27,true,ENTERPRISE,Maria Smith
+CUST-1063,Anna,,anna.hassan97@company.com,Hassan Pvt Ltd,BR,+1-820-9648751,466027.52,INR,2023-09-05,true,GOVERNMENT,Lucas Dubois
+CUST-1064,Anna,Müller,anna.müller54@biz.io,Müller LLC,SG,+1-938-1861596,89403.47,JPY,2024-02-18,false,ENTERPRISE,Sophie Müller
+CUST-1065,David,,david.patel65@biz.io,Patel AG,JP,+1-521-3905518,268897.9,AUD,2023-06-26,N,STARTUP,Priya Silva
+CUST-1066,Priya,Dubois,priya.dubois62@enterprise.net,Dubois Pvt Ltd,CA,+1-991-3457461,147377.02,GBP,2023-06-10,N,STARTUP,Lucas Wang
+CUST-1067,  Emily  ,Patel,,Patel Ltd.,FR,+1-687-9010256,379175.97,GBP,2022-07-03,N,ENTERPRISE,Chen Smith
+CUST-1068,Chen,Schmidt,chen.schmidt64ATcompany.com,Schmidt AG,AU,+1-856-9796605,469587.45,INR,2022-08-19,false,STARTUP,James Müller
+CUST-1069,Emily,,emily.patel79@corp.org,Patel GmbH,US,+1-441-8494978,477247.24,AUD,2023-06-20,false,ENTERPRISE,Chen Smith
+CUST-1070,Lucas,Johnson,lucas.johnson48@biz.io,Johnson Corp.,BR,+1-975-4664338,341769.25,USD,2024-12-17,Y,ENTERPRISE,Omar Patel
+CUST-1071,Chen,Wang,chen.wang67@corp.org,,BR,+1-777-1968662,338020.02,USD,2022-01-07,  true  ,STARTUP,Omar Schmidt
+CUST-1072,Maria,Dubois,maria.dubois37@corp.org,Dubois Inc.,CA,+1/586/7302286,437904.09,GBP,2024-03-15,false,ENTERPRISE,Lucas Dubois
+CUST-1073,Omar,Smith,omar.smith30@company.com,Smith AG,CA,+1-216-5037710,54943.87,AUD,2022-04-10,Y,SMB,James Wang
+CUST-1074,Lucas,Patel,lucas.patel74@biz.io,Patel Pvt Ltd,CA,+1-262-3938247,216464.29,GBP,2024-02-20,1,GOVERNMENT,David Wang
+CUST-1075,Sophie,Patel,sophie.patel39@company.com,Patel Ltd.,IN,+1-538-2326581,424331.03,  EUR  ,2022-03-22,N,SMB,Anna Silva
+CUST-1076,James,Patel,james.patel95@gmail.com,Patel Ltd.,IN,+1-994-5748945,269156.81,GBP,2024-10-15,false,STARTUP,Anna Müller
+CUST-1077,Emily,Patel,emily.patel3@enterprise.net,Patel GmbH,SG,+1-711-6663388,411688.01,AUD,2024-08-01,1,GOVERNMENT,Omar Schmidt
+CUST-1078,Maria,Schmidt,maria.schmidt53@company.com,Schmidt Inc.,SG,+1/875/9184838,278063.56,AUD,2023/08/11,false,,Omar Wang
+CUST-1079,Emily,Hassan,emily.hassan46@enterprise.net,Hassan Corp.,GB,  +1-282-1531577  ,191698.94,,2022-06-19,0,STARTUP,Maria Hassan
+CUST-1080,Priya,Patel,priya.patel35@gmail.com,Patel SA,,+1-801-3419132,357792.14,USD,2023-05-08,0,STARTUP,Chen Johnson
+CUST-1081,Anna,Schmidt,anna.schmidt56@company.com,Schmidt LLC,US,+1-661-9230960,278753.67,EUR,2024/02/18,1,,David Wang
+CUST-1082,Anna,,anna.müller12@gmail.com,Müller LLC,BR,+1/305/1440601,51066.81,GBP,2022-01-26,0,SMB,Chen Smith
+CUST-1083,Lucas,Silva,  lucas.silva64@company.com  ,Silva Corp.,JP,  +1-400-8681643  ,8349.85,JPY,2023-11-06,0,SMB,Emily Patel
+CUST-1084,Chen,Smith,chen.smith38@corp.org,Smith Pvt Ltd,SG,+1-758-4018677,277299.08,INR,2023-03-06,1,ENTERPRISE,David Dubois
+CUST-1085,Lucas,Patel,lucas.patel85@company.com,Patel Corp.,CA,,330512.81,AUD,2024-03-29,1,,Lucas Patel
+CUST-1086,Omar,Hassan,omar.hassan58@enterprise.net,,GB,+1-287-2947320,366424.61,GBP,2023-02-28,1,GOVERNMENT,
+CUST-1087,Maria,Schmidt,maria.schmidt83@gmail.com,Schmidt Pvt Ltd,BR,+1-673-4889890,316731.36,AUD,2022-03-01,N,GOVERNMENT,Priya Patel
+CUST-1088,Maria,Kim,maria.kim69@company.com,Kim LLC,SG,+1-601-2916496,423531.31,AUD,2023-09-02,,  STARTUP  ,Maria Wang
+CUST-1089,Chen,Hassan,chen.hassan54@biz.io,Hassan AG,FR,+1-701-5845843,160717.11,USD,2022-01-20,N,GOVERNMENT,Sophie Smith
+CUST-1090,Sophie,Dubois,lucas.patel85@company.com,Dubois GmbH,JP,+1-315-2916069,273837.56,JPY,2022-03-27,0,GOVERNMENT,Priya Silva
+CUST-1091,James,Dubois,james.dubois45@gmail.com,Dubois Corp.,AU,+1-824-8183451,73921.31,EUR,2023-12-20,true,STARTUP,Lucas Silva
+CUST-1092,Omar,Johnson,omar.johnson97@corp.org,Johnson GmbH,AU,+1-979-7588425,290825.64,INR,2022-06-04,Y,STARTUP,Anna Dubois
+CUST-1093,Anna,Kim,anna.kim94ATgmail.com,Kim Inc.,CA,+1-706-5505300,145378.57,EUR,2024-09-20,false,  ENTERPRISE  ,James Johnson
+CUST-1094,Chen,Dubois,chen.dubois1@corp.org,Dubois SA,  GB  ,+1-456-2382787,452381.13,INR,2023-04-25,Y,ENTERPRISE,Maria Wang
+CUST-1095,Omar,Dubois,  omar.dubois2@enterprise.net  ,,DE,+1-506-3300647,407617.12,AUD,2022/10/20,Y,SMB,Priya Wang
+CUST-1096,Emily,Dubois,emily.dubois12@gmail.com,Dubois Ltd.,IN,+1-286-5163551,302003.89,AUD,2023-09-10,true,GOVERNMENT,James Patel
+CUST-1097,  Maria  ,Patel,maria.patel82@biz.io,Patel SA,SG,+1-759-3898604,477454.23,USD,2022-01-29,Y,GOVERNMENT,Omar Smith
+CUST-1098,David,Johnson,david.johnson36@gmail.com,Johnson GmbH,DE,,462690.74,JPY,2022/12/26,N,SMB,Anna Hassan
+CUST-1099,Lucas,Wang,lucas.wang17@enterprise.net,Wang Pvt Ltd,GB,+1-790-2293020,257837.03,EUR,2023-06-07,true,ENTERPRISE,
+CUST-1100,Priya,Schmidt,priya.schmidt47@corp.org,Schmidt SA,AU,+1-937-6367620,43554.1,JPY,2022-04-18,true,  GOVERNMENT  ,Lucas Silva
+CUST-1101,Omar,Dubois,omar.dubois48@company.com,Dubois Inc.,IN,+1-759-5112546,466536.78,GBP,2022-01-20,Y,GOVERNMENT,Lucas Johnson
+CUST-1102,Priya,Smith,priya.smith8@company.com,Smith SA,AU,+1-965-2424426,255186.74,INR,2022-05-08,N,STARTUP,David Müller
+CUST-1103,Lucas,Patel,lucas.patel26@company.com,Patel LLC,BR,+1-988-4483557,234356.56,USD,2023-09-16,false,SMB,
+CUST-1104,  Anna  ,Smith,anna.smith87@enterprise.net,Smith Inc.,DE,,69704.04,GBP,2022-06-22,1,,Priya Dubois
+CUST-1105,Maria,Müller,maria.müller6@corp.org,Müller LLC,CA,+1-419-4139874,225775.66,JPY,2023-05-19,0,  GOVERNMENT  ,David Wang
+CUST-1106,Omar,Patel,omar.patel49@enterprise.net,Patel Inc.,US,+1-424-1491630,  390376.45  ,JPY,2023-04-22,Y,SMB,James Patel
+CUST-1107,David,Müller,david.müller23ATcompany.com,Müller GmbH,SG,+1-776-4158036,406148.58,JPY,,N,ENTERPRISE,James Müller
+CUST-1108,Priya,Wang,priya.wang92@company.com,Wang Pvt Ltd,DE,+1-573-2216878,471251.99,USD,2023-10-23,N,GOVERNMENT,Sophie Müller
+CUST-1109,Omar,Kim,omar.kim29@biz.io,Kim Pvt Ltd,SG,+1-989-1543292,162517.37,JPY,2022-08-02,N,ENTERPRISE,Anna Wang
+CUST-1110,Maria,Müller,maria.müller2@enterprise.net,  Müller SA  ,CA,+1-623-9272543,178859.43,INR,2023-04-07,Y,ENTERPRISE,Anna Silva
+CUST-1111,Maria,Müller,maria.müller49@company.com,Müller GmbH,US,+1-869-3768193,  219929.19  ,EUR,2024-04-18,false,STARTUP,  Lucas Patel  
+CUST-1112,Emily,Hassan,emily.hassan20@gmail.com,Hassan SA,US,+1-853-5895783,  239417.47  ,INR,2023/06/27,0,GOVERNMENT,Sophie Schmidt
+CUST-1113,Sophie,  Silva  ,sophie.silva35@biz.io,Silva Ltd.,SG,+1-262-7494562,212222.88,INR,2023-04-28,Y,ENTERPRISE,Omar Kim
+CUST-1114,Emily,Wang,emily.wang97@corp.org,Wang LLC,CA,+1-842-3480985,132653.75,USD,2024-03-24,1,ENTERPRISE,Emily Kim
+CUST-1115,David,,david.johnson20@company.com,  Johnson AG  ,BR,+1-620-5431477,245364.47,USD,2024-04-05,true,  GOVERNMENT  ,Priya Schmidt
+CUST-1116,Lucas,Müller,lucas.müller44@enterprise.net,Müller Inc.,GB,+1-653-6383277,211302.5,EUR,2024-04-13,true,ENTERPRISE,Chen Johnson
+CUST-1117,Omar,,maria.müller2@enterprise.net,Smith GmbH,IN,+1-675-9474614,461921.42,EUR,2024-07-02,0,STARTUP,Lucas Johnson
+CUST-1118,David,Schmidt,david.schmidt74@company.com,Schmidt GmbH,US,+1-335-3905824,9189.54,GBP,2023-07-18,0,GOVERNMENT,Sophie Silva
+CUST-1119,Emily,Smith,emily.smith1@biz.io,Smith LLC,DE,+1-544-5638619,431438.34,AUD,2023-09-04,true,ENTERPRISE,Emily Smith
+CUST-1120,Chen,Schmidt,chen.schmidt38@enterprise.net,Schmidt SA,AU,+1-427-9969688,240488.92,GBP,2022-12-15,true,ENTERPRISE,Lucas Hassan
+CUST-1121,Chen,Müller,chen.müller29@enterprise.net,Müller LLC,JP,+1-681-1900549,293869.44,USD,2023-02-03,false,STARTUP,Chen Wang
+CUST-1122,  Anna  ,Smith,anna.smith19@enterprise.net,Smith SA,US,+1-414-3828735,83425.38,USD,2024-06-07,0,GOVERNMENT,James Hassan
+CUST-1123,Anna,Schmidt,anna.schmidt97@biz.io,Schmidt Pvt Ltd,FR,+1-802-6135759,412802.7,GBP,2024-12-01,1,SMB,Sophie Müller
+CUST-1124,Chen,Smith,chen.smith30@company.com,Smith Inc.,US,+1-855-5291430,313451.71,USD,,0,ENTERPRISE,Sophie Wang
+CUST-1125,James,Silva,james.silva85@gmail.com,Silva AG,,+1-308-9350675,103875.95,JPY,2024-01-04,1,GOVERNMENT,Sophie Müller
+CUST-1126,James,Johnson,  james.johnson74@corp.org  ,Johnson LLC,JP,+1-503-5431282,54405.41,USD,2024-01-08,1,,James Wang
+CUST-1127,Chen,Müller,  chen.müller57@biz.io  ,Müller Pvt Ltd,GB,+1-906-9023619,326179.01,USD,2022-05-01,N,GOVERNMENT,Sophie Wang
+CUST-1128,Anna,Kim,anna.kim88ATcompany.com,Kim Inc.,BR,+1-790-4757843,336572.96,JPY,2022-07-15,false,STARTUP,David Wang
+CUST-1129,Omar,Kim,omar.kim2@company.com,Kim Inc.,AU,+1-251-9504862,323442.07,  EUR  ,  2024-07-06  ,0,GOVERNMENT,James Johnson
+CUST-1130,James,Hassan,james.hassan12@biz.io,Hassan Inc.,AU,+1-255-4739945,169326.45,JPY,2024-01-15,Y,  SMB  ,Lucas Hassan
+CUST-1131,Maria,Schmidt,maria.schmidt64@company.com,Schmidt GmbH,CA,  +1-395-6669584  ,28017.68,AUD,2024-07-11,true,SMB,James Hassan
+CUST-1132,Omar,Smith,omar.smith66@company.com,Smith SA,BR,+1-628-5164755,481978.8,INR,2022-10-10,false,STARTUP,Omar Müller
+CUST-1133,Omar,Patel,omar.patel27@biz.io,Patel Ltd.,FR,+1-910-6408662,381583.64,JPY,2024-05-04,true,GOVERNMENT,
+CUST-1134,James,  Schmidt  ,james.schmidt35@company.com,Schmidt Ltd.,AU,+1-304-4763253,282828.92,AUD,2022-04-07,0,STARTUP,James Schmidt
+CUST-1135,Priya,Kim,priya.kim29@enterprise.net,Kim SA,FR,+1-276-4136946,,INR,2023-06-26,true,ENTERPRISE,Chen Schmidt
+CUST-1136,Anna,Kim,anna.kim81ATbiz.io,Kim Inc.,IN,+1-733-2143811,83888.39,,2023-03-13,1,SMB,Emily Hassan
+CUST-1137,Omar,Schmidt,omar.schmidt86@enterprise.net,Schmidt LLC,AU,+1-316-7473923,363367.93,GBP,2024-11-07,Y,SMB,Maria Johnson
+CUST-1138,Omar,Hassan,omar.hassan81@gmail.com,Hassan Inc.,CA,+1/273/3579573,,EUR,2022-05-25,N,GOVERNMENT,David Smith
+CUST-1139,,Johnson,david.johnson83@biz.io,Johnson Inc.,GB,+1-488-8342987,,JPY,2024-03-11,true,SMB,Anna Schmidt
+CUST-1140,Omar,,omar.wang6@gmail.com,Wang LLC,AU,+1-861-9599207,96076.4,GBP,2023-01-07,true,GOVERNMENT,Maria Silva
+CUST-1141,Lucas,Johnson,lucas.johnson93ATbiz.io,,AU,+1-536-6128383,80435.51,GBP,,N,GOVERNMENT,Anna Wang
+CUST-1142,Anna,Dubois,anna.dubois58@enterprise.net,Dubois SA,FR,+1-401-5416344,315176.35,USD,2022-03-05,true,SMB,Omar Silva
+CUST-1143,Omar,Dubois,omar.dubois47@corp.org,Dubois GmbH,CA,+1-210-5007754,404237.33,EUR,2022-10-15,N,SMB,  Sophie Müller  
+CUST-1144,Priya,Johnson,maria.schmidt64@company.com,Johnson Corp.,US,+1-531-2731828,263079.59,AUD,2022-12-23,0,ENTERPRISE,David Patel
+CUST-1145,Anna,Müller,chen.hassan54@biz.io,Müller SA,FR,+1-934-2985251,210233.77,USD,2024-09-07,true,,Chen Kim
+CUST-1146,Chen,Hassan,chen.hassan74@company.com,Hassan Inc.,US,+1-945-5755579,112213.74,INR,2022-12-16,0,SMB,Omar Silva
+CUST-1147,Anna,Dubois,anna.dubois30@corp.org,Dubois LLC,FR,+1-381-8983760,301907.83,JPY,2022/08/29,N,ENTERPRISE,David Hassan
+CUST-1148,James,Hassan,james.hassan30@corp.org,Hassan AG,DE,+1-460-9005101,455492.25,JPY,2023/01/23,Y,ENTERPRISE,David Patel
+CUST-1149,Anna,Smith,anna.smith14@company.com,Smith Pvt Ltd,CA,+1-623-9094465,281751.45,GBP,2024-03-26,,GOVERNMENT,Chen Johnson
+,David,Müller,david.müller21@corp.org,  Müller Inc.  ,IN,+1-823-1633429,465689.07,AUD,2022-04-28,N,GOVERNMENT,Omar Silva
+CUST-1151,Emily,Hassan,  emily.hassan79@company.com  ,Hassan Ltd.,AU,+1-615-4360650,,JPY,2023-12-14,1,SMB,
+CUST-1152,David,Hassan,david.hassan72@gmail.com,Hassan LLC,SG,+1-653-7326357,386133.76,INR,2022-02-26,1,SMB,Priya Müller
+CUST-1153,Anna,Hassan,,Hassan Inc.,AU,+1-787-5514342,374347.35,EUR,2023-02-13,N,SMB,Priya Kim
+CUST-1154,Maria,  Johnson  ,maria.johnson87@corp.org,Johnson LLC,SG,+1-702-4068080,458423.38,EUR,  2022-09-20  ,0,ENTERPRISE,David Wang
+CUST-1155,  Maria  ,Hassan,maria.schmidt32@company.com,Hassan SA,IN,+1-827-6756203,251891.16,AUD,2024-01-18,1,SMB,Priya Johnson
+CUST-1156,Priya,Hassan,priya.hassan49@company.com,Hassan AG,BR,+1-523-9164132,283258.53,,2022-05-03,1,ENTERPRISE,Anna Silva
+CUST-1157,Omar,Hassan,omar.hassan45@gmail.com,Hassan Corp.,BR,+1-999-5774942,338230.46,AUD,2022-06-10,1,SMB,Anna Smith
+CUST-1158,Emily,Smith,emily.smith11@company.com,Smith LLC,JP,+1-571-9739850,209924.59,USD,2023-04-26,false,ENTERPRISE,  David Johnson  
+CUST-1159,Omar,Schmidt,omar.schmidt99@corp.org,Schmidt Inc.,GB,+1-955-5767670,67573.8,EUR,2024-01-01,1,GOVERNMENT,Omar Silva
+CUST-1160,Chen,Hassan,chen.hassan76@biz.io,Hassan GmbH,AU,+1-432-2502467,186062.74,GBP,2022-10-07,0,GOVERNMENT,  Sophie Silva  
+CUST-1161,Lucas,Kim,lucas.kim1@biz.io,Kim Ltd.,CA,+1/425/5412076,123583.1,JPY,2023-07-11,false,STARTUP,Maria Wang
+CUST-1162,Maria,Dubois,,Dubois SA,FR,+1-944-1137641,79588.43,GBP,2024-10-17,0,ENTERPRISE,Chen Schmidt
+CUST-1163,David,Johnson,david.johnson24@company.com,Johnson SA,JP,+1-234-4341683,386643.0,EUR,2023-10-02,N,ENTERPRISE,Omar Hassan
+CUST-1164,Sophie,Silva,  sophie.silva47@gmail.com  ,Silva Ltd.,CA,+1-209-1704531,346921.95,EUR,2022-07-03,0,STARTUP,James Schmidt
+CUST-1165,Chen,Hassan,chen.hassan17@corp.org,Hassan LLC,  IN  ,+1-566-3260430,24546.83,JPY,2024-09-30,N,STARTUP,Lucas Kim
+CUST-1166,Omar,Wang,omar.wang68@company.com,Wang LLC,FR,+1-834-7108168,123199.35,AUD,2024-03-04,false,SMB,Anna Smith
+CUST-1167,,Johnson,maria.johnson6@company.com,Johnson LLC,JP,,,AUD,2022-06-13,false,GOVERNMENT,James Kim
+CUST-1168,James,Johnson,james.johnson10@company.com,Johnson Corp.,IN,+1-383-7965641,384310.29,AUD,2024-05-24,N,GOVERNMENT,Chen Hassan
+CUST-1169,Sophie,Müller,sophie.müller71@enterprise.net,Müller Pvt Ltd,BR,+1-984-5262908,228939.72,USD,2023-08-06,true,,Priya Müller
+CUST-1170,Lucas,Hassan,lucas.hassan13@gmail.com,Hassan GmbH,  GB  ,+1-782-4647992,363172.36,EUR,2022-07-15,1,,Anna Müller
+CUST-1171,David,Smith,david.smith99@company.com,Smith LLC,US,+1-778-3509536,350395.48,AUD,2024-03-15,true,ENTERPRISE,Lucas Smith
+CUST-1172,Anna,Johnson,anna.johnson74@gmail.com,Johnson SA,JP,+1-699-7632348,102069.15,AUD,  2023-05-12  ,1,  ENTERPRISE  ,David Müller
+CUST-1173,Anna,Müller,anna.müller99@enterprise.net,Müller Inc.,IN,+1-582-3617098,,EUR,2022-10-30,1,ENTERPRISE,Sophie Schmidt
+CUST-1174,Omar,Patel,omar.patel70@biz.io,Patel Ltd.,CA,,34754.47,AUD,2022-04-19,Y,STARTUP,Anna Johnson
+CUST-1175,David,,david.patel66@gmail.com,Patel AG,US,+1-512-6596369,373473.41,GBP,2023-09-12,true,ENTERPRISE,David Schmidt
+CUST-1176,Lucas,Patel,lucas.patel44@corp.org,Patel GmbH,IN,+1-786-3562705,159629.47,INR,2023-02-28,true,SMB,Lucas Hassan
+CUST-1177,  David  ,Wang,david.wang41@gmail.com,  Wang GmbH  ,CA,+1-510-8432381,411740.77,AUD,,Y,STARTUP,Emily Patel
+CUST-1178,Priya,Schmidt,priya.schmidt11@corp.org,Schmidt Pvt Ltd,JP,,463090.37,EUR,2023-02-20,Y,GOVERNMENT,Sophie Müller
+CUST-1179,Priya,Smith,priya.smith6@biz.io,Smith AG,BR,+1-921-1646123,228546.75,USD,2023-05-19,0,ENTERPRISE,Omar Schmidt
+CUST-1180,Sophie,Smith,sophie.smith37@corp.org,Smith Corp.,JP,+1-315-4016063,469232.02,EUR,2023-10-25,N,SMB,Maria Silva
+CUST-1181,Chen,Johnson,chen.johnson15@corp.org,Johnson LLC,FR,+1-589-1736621,456565.13,AUD,2022-11-29,N,ENTERPRISE,Lucas Dubois
+CUST-1182,Chen,Johnson,chen.johnson26@gmail.com,  Johnson GmbH  ,IN,+1-875-8981122,223728.3,USD,2023-07-24,true,,
+CUST-1183,Emily,Kim,chen.hassan74@company.com,Kim Corp.,SG,+1-381-8639301,  183293.38  ,GBP,2024-02-16,0,ENTERPRISE,Chen Johnson
+CUST-1184,Lucas,Müller,lucas.müller68@company.com,Müller AG,SG,+1-923-5818203,424660.0,JPY,2023-12-26,true,GOVERNMENT,Chen Kim
+CUST-1185,Lucas,Patel,lucas.patel16@gmail.com,Patel Inc.,US,,346558.45,USD,2024-11-03,  Y  ,STARTUP,Emily Kim
+CUST-1186,Chen,Patel,chen.patel44@corp.org,Patel Pvt Ltd,BR,+1-673-7944979,32731.03,JPY,2023-10-09,Y,STARTUP,Anna Johnson
+CUST-1187,Lucas,Schmidt,lucas.schmidt49@biz.io,Schmidt Pvt Ltd,AU,,188933.87,GBP,2023-09-12,1,SMB,  Sophie Hassan  
+CUST-1188,Omar,Wang,omar.wang44@corp.org,Wang Ltd.,BR,+1-335-4442468,232387.36,  JPY  ,2022-04-01,true,STARTUP,James Johnson
+CUST-1189,Lucas,Schmidt,lucas.schmidt82@company.com,,FR,+1/215/9624506,178407.48,EUR,2023-08-04,N,STARTUP,James Wang
+CUST-1190,James,Johnson,james.johnson7@gmail.com,Johnson AG,SG,+1-540-4324357,337080.78,INR,2022-07-10,false,GOVERNMENT,Sophie Dubois
+CUST-1191,Priya,Wang,priya.wang47@corp.org,Wang Corp.,DE,+1-559-9030449,89546.76,JPY,2024/11/06,Y,ENTERPRISE,Omar Dubois
+CUST-1192,David,Patel,david.patel71@company.com,Patel Ltd.,CA,+1-550-4962012,336454.57,AUD,2024/09/23,0,ENTERPRISE,Chen Silva
+CUST-1193,Maria,Kim,,Kim LLC,US,+1-876-3503436,149294.11,INR,2023-10-11,false,GOVERNMENT,Anna Johnson
+CUST-1194,Emily,Hassan,emily.hassan17@enterprise.net,Hassan AG,GB,+1-440-8242984,200162.82,INR,2024-06-10,false,SMB,David Müller
+CUST/1195,Chen,Silva,chen.silva18@gmail.com,Silva GmbH,FR,+1-625-8650891,349218.31,JPY,2024-11-09,0,SMB,Emily Schmidt
+CUST-1196,  Priya  ,Hassan,  priya.hassan53@biz.io  ,Hassan Corp.,DE,+1-948-9831661,491915.85,INR,2024-12-07,Y,ENTERPRISE,Omar Kim
+CUST-1197,James,Müller,james.müller61@corp.org,Müller Inc.,GB,+1-911-6101462,  284034.61  ,JPY,2022-04-16,1,ENTERPRISE,Maria Wang
+CUST-1198,Lucas,Silva,lucas.silva79@enterprise.net,Silva GmbH,JP,+1-379-5383091,121916.96,JPY,2023-12-04,N,SMB,David Smith
+CUST-1199,Sophie,  Wang  ,sophie.wang74@enterprise.net,Wang Ltd.,BR,+1-899-7544296,76849.17,USD,2024-07-08,1,ENTERPRISE,Anna Smith
+CUST-1200,Lucas,Müller,lucas.müller35@gmail.com,Müller Corp.,IN,+1-893-4018500,,USD,  2024-12-11  ,1,STARTUP,James Schmidt
